@@ -1,0 +1,54 @@
+/* Custom Styles for Jimma University Theme */
+:root {
+    --primary-color: #003366;
+    --secondary-color: #FFD700;
+    --white: #FFFFFF;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+}
+
+header {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+.navbar-nav .nav-link {
+    color: var(--white) !important;
+}
+
+.navbar-nav .nav-link.active {
+    color: var(--secondary-color) !important;
+    font-weight: bold;
+}
+
+footer {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+.logo img {
+    height: 50px;
+}
+
+.card {
+    border: 1px solid var(--primary-color);
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.card-header {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+}
